@@ -21,7 +21,9 @@ public class Consola {
         // nextLine lee la linea completa (con espacios); trim quita
         // espacios sobrantes 
         return scanner.nextLine().trim();
+
     }
+    
 
     public int leerEntero(String mensaje) {
         // se repite hasta obtener un numero valida asi el 
