@@ -100,7 +100,6 @@ public final class ParserEntrada {
         }
         return lista;
     }
-
     // elimina todos los espacios 
     // porque los espacios no son simbolos
     //"\\s+" = uno o más espacios, tabs o saltos de linea
