@@ -8,7 +8,7 @@ import java.util.Objects;
  Esta clase es inmutable; una vez creada no cambia. La decisión 
  fue tomada porque asi se puede guardar en lustas y compararla
  sin que alguien la modifique por accidente.
- "modificar" una regla se reemplaza por otra nueva.
+ "modificar" una regla se reemplaza por otra nueva
  */
 public class Produccion {
 
