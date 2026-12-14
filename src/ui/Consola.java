@@ -9,6 +9,7 @@ import java.util.Scanner;
 */
 public class Consola {
 
+    
     // el unico scanner para el programa. Crea varios System.in
     // puede perder datos y bufer de entrada 
     // final porque nunca se reasigna
@@ -23,7 +24,7 @@ public class Consola {
         return scanner.nextLine().trim();
 
     }
-    
+
 
     public int leerEntero(String mensaje) {
         // se repite hasta obtener un numero valida asi el 
