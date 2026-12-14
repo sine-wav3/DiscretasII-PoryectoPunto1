@@ -9,7 +9,7 @@ import java.util.Scanner;
 */
 public class Consola {
 
-    
+
     // el unico scanner para el programa. Crea varios System.in
     // puede perder datos y bufer de entrada 
     // final porque nunca se reasigna
@@ -39,7 +39,6 @@ public class Consola {
             }
         }
     }
-
     public boolean confirmar(String mensaje) {
         /// toLowerCase para aceptar "S" o "s" o "Si" o "sí"
         // cualquier otra respuesta = no
